@@ -1,0 +1,6 @@
+@AINews.Web_HostAddress = http://localhost:5147
+
+GET {{AINews.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
